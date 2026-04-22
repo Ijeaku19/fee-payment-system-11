@@ -1,0 +1,14 @@
+body{
+    background-color: white;
+    margin: 0;
+    border: 50px;
+    padding: 20px;
+}
+
+.container{
+    margin: 0 0 12px;
+}
+   
+.section1{
+    margin-bottom: 16px;
+}

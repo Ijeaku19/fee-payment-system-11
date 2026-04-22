@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/practice1.css">
+    <title>Fee Payment</title>
+</head>
+<body>
+    <main class="container">
+        <h1>Fee Payment</h1>
+S
+    <div class="section1">
+        <h2>Payer Information</h2>
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" required placeholder="Nwosu Francis">
+
+    </div>
+
+    <div class="section1">
+        <label for="">StudentId</label>
+        <input type="text" id="StudentId" name="StudentId" required placeholder="CUN2024/0765">
+    </div>
+
+    <div class="section1">
+        <label for="">Fee Type
+            <select name="" id="feetype" required>
+                <option value="tuition">Tuition</option>
+                <option value="accomodation">Accomodation</option>
+                <option value="feeding">Feeding</option>
+                <option value="sug">SUG</option>
+            </select>
+        </label>
+    </div>
+
+    <div class="section2">
+        <h2>Payment Details</h2>
+        <label for="amount">Amount (&#8358)</label>
+        <input type="number" id="amount" name="amount" required min="1" placeholder="100.00"><br>
+
+        
+    </div>
+
+    <div class="section2">
+        <label for="cardNumber">Card number</label>
+        <input type="text" id="cardNumber" inputmode="numeric" maxlength="19" placeholder="234 098 6574">
+
+    </div>
+
+    <div >
+        <a class="Pay" href="">Pay</a>
+    </div>
+</body>
+</html>
